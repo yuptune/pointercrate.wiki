@@ -1,5 +1,3 @@
-## Getting Started (Linux)
-
 The goal of this section is to compile and successful run the `pointercrate-example` binary target to set up a locally running demonlist-clone. 
 
 We assume that you have a rust toolchain set up. If not, install the latest stable one using [`rustup`](https://rustup.rs):
